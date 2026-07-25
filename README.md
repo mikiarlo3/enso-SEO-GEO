@@ -4,7 +4,6 @@
 
 **enso SEO/GEO is [enso.bot](https://www.enso.bot)'s open-source SEO + GEO audit skill for [Claude Code](https://claude.ai/claude-code) — the most incredible, fastest, easiest way to audit a site for both classic search and AI answer engines.** One command spins up 25 sub-skills and 18 specialist agents in parallel across technical SEO, content quality (E-E-A-T), Schema.org markup, AI search optimization (GEO), local SEO, e-commerce, and international SEO. A full site audit lands in minutes — not the hours a manual review takes — and every run ends with a prioritized action plan of testable recommendations grounded in primary-source guidance from Google.
 
-[![CI](https://github.com/mikiarlo3/enso-SEO-GEO/actions/workflows/ci.yml/badge.svg)](https://github.com/mikiarlo3/enso-SEO-GEO/actions/workflows/ci.yml)
 [![Claude Code Skill](https://img.shields.io/badge/Claude%20Code-Skill-blue)](https://claude.ai/claude-code)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Version](https://img.shields.io/github/v/release/mikiarlo3/enso-SEO-GEO)](https://github.com/mikiarlo3/enso-SEO-GEO/releases)
