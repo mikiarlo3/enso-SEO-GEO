@@ -1,0 +1,47 @@
+# flow-prompts.lock — SHA-256 baseline for synced FLOW prompts
+# Ref: HEAD | format: <sha256hex>  <rel_path> (sha256sum-compatible)
+
+a616e2d63d15318fc1aa4fa3576b6798263bdb1e710381c33b39d2956d6bb164  skills/seo-flow/references/bibliography.md
+949f71f59c11a12ef2354c88277afa162a7e43fd02d02cff4c525605e00f3e25  skills/seo-flow/references/flow-framework.md
+009f7154b8db11d200ff78fe8220fc0117b08ea2dfd500ed5ec34624fa29549e  skills/seo-flow/references/prompts/README.md
+7a2d1331a3329792346f7579a4e6769cbe18e9b6f07a6e3d32df6903fd5fa8da  skills/seo-flow/references/prompts/find/content-planning-for-topical-relevance-prompt.md
+ec8877159e0fd38662a2ac3cd55d48a402ea67a518d2af6e6c0053be75834092  skills/seo-flow/references/prompts/find/content-prioritization-prompt.md
+3e37c0439ab27bd946830fc379798c8da3aa92e8344635e9e677ca7e836b6623  skills/seo-flow/references/prompts/find/keyword-research-prompt.md
+e08bf121d5609b2a7cbf5fb1b3d607ed9a1ee94f51e9e86d403433592a76ee46  skills/seo-flow/references/prompts/find/keyword-variations-for-topical-relevance-prompt.md
+0a655775fe4883d6f858f5b9200f24b1d2bc92f6d7ca273343632f7668a3aa36  skills/seo-flow/references/prompts/find/prompt-audience-avatar.md
+0f116aa98567b106e5ecc1bb570e712e3c99328b1ffea9f86534217bbcb152de  skills/seo-flow/references/prompts/leverage/backlink-competition-prompt.md
+34d9b153b6bc5bb3c20c43e39fd2d9c15c2476a6e32a2afbd48723fdf16d8fef  skills/seo-flow/references/prompts/local/ai-homepage-rewrite-prompt.md
+fa83f7e41da296bc4d7deaa537bc82610810821d73088ad3016a9e857e7e9569  skills/seo-flow/references/prompts/local/claude-deep-research-prompt.md
+261d8ad4bff07a60e9461f9e47515eb47f91d3b8cd67a848ea225db5a93a90c9  skills/seo-flow/references/prompts/local/gbp-categories-prompt.md
+616fb11d06a86909e8687a06e9761081dece6178211e8997c8881af377bcfe5d  skills/seo-flow/references/prompts/local/gbp-description-claude-prompt-1.md
+75d9f3928fe452b6889ba64778cbca7932a37b804789120e0002871ae7b228f0  skills/seo-flow/references/prompts/local/gbp-description-claude-prompt-2.md
+2ff8d13dacf3adc30e1b5418438db4978b2828756f663686d6a39a45e9677578  skills/seo-flow/references/prompts/local/gbp-description-claude-prompt-3.md
+78b46bf35afa44907c52f064fb4985353c20f039fa45048953327ad06b4e2217  skills/seo-flow/references/prompts/local/gbp-services-prompt.md
+417a71e7a5821abb1a735f1897cdfa573df2134e59652bafff63a867d338b4ca  skills/seo-flow/references/prompts/local/prompt-generating-a-meta-description.md
+f488fafa5f51838a6600b16cbea71acc577ca2537b91b17b0b58de84b9389373  skills/seo-flow/references/prompts/local/prompt-generating-a-title-tag.md
+46e587355a588ce92bc97eddd52b3b5a5887eb48ead1fa5e37bcec646e885ea3  skills/seo-flow/references/prompts/local/prompt-rewriting-existing-homepage.md
+0a3cb30b7800b6793ea5985474cf2f0f97a98465465711d4be26600f476cdeec  skills/seo-flow/references/prompts/local/prompt-rewriting-existing-service-page.md
+3194ebeb8a75a9162b8a3cb5ddbd9999f02ba048035e8ae6fde8efd5bbacf774  skills/seo-flow/references/prompts/optimize/ai-detector-test-follow-up-prompt.md
+05b03f53f0a10872f7d18bbd2e7d605abf80f9736425bf0fabf3d7067acfcf80  skills/seo-flow/references/prompts/optimize/ai-supporting-pages-rewrite-prompt.md
+3a49fb6e179ab3e9794d9b95ed44377cc0692cab6c263fbb4b119393f8a39e0c  skills/seo-flow/references/prompts/optimize/basic-prompt.md
+3e24b9caf6f962d8e75ef8a11a1039267f8034a92d92ac02338dae4a88f4c623  skills/seo-flow/references/prompts/optimize/blog-post-outline-prompt.md
+cde4abaf8c277b018c447af63eeb86343e0dbea3ef95ef3805a75da7acf586af  skills/seo-flow/references/prompts/optimize/blog-post-writing-prompt.md
+6594a31aa7301a0d73b56f331e91a424debb1735bcb6ab0ec4a6ed38b21c87e0  skills/seo-flow/references/prompts/optimize/claude-prompt-1.md
+1c3339ff1595e84492d7c2dbe414445f2e5590429c671272b0d657708351544c  skills/seo-flow/references/prompts/optimize/claude-prompt-2.md
+a822e7288f9e540fcf62e622fc3ffde4746cb1eb8015edda5de3278fb74c8552  skills/seo-flow/references/prompts/optimize/ctr-audit-prompt.md
+6605fc95ee84480058fa56b32d5ace109c7feb7d08ac8142a22b10fea5f49b0f  skills/seo-flow/references/prompts/optimize/follow-up-prompt-1.md
+cace628298a512c14516cb836cfacc9382b7ca57f4d8c2308fadc3bf5e68997e  skills/seo-flow/references/prompts/optimize/follow-up-prompt-2.md
+125288011194ef48e37a1254c75425ea7748779119a95959153fb805ba5b9394  skills/seo-flow/references/prompts/optimize/follow-up-prompt.md
+14dc84181cedd002c87e14c264d1dd9dfd1852ed6c8d798d36eee39cceea867d  skills/seo-flow/references/prompts/optimize/paa-question-rewording-prompt.md
+bc7273e9dd2c53d0ac9b44074b6511977e0e6057032d3b69f9665e0960f01d49  skills/seo-flow/references/prompts/optimize/prompt-core-30-content-audit.md
+75d35ca1081027a583ff69ce0bfb807624d54d7638283dab0f5f3a8a29aeac4a  skills/seo-flow/references/prompts/optimize/property-content-with-authority-audit-prompt.md
+ba81f6f1f2a9366c18a7ad1790c4a130365dd1ff3fb03af8a7db881d13e36b87  skills/seo-flow/references/prompts/optimize/reddit-claude-prompt.md
+a9395f57ea0d02dfd2632ded2f27a92125493a30b87c5a0928d365ac27cefa8b  skills/seo-flow/references/prompts/optimize/schema-prompt-1.md
+ca3b07dfa50970856dcffb3a130094d5d2a35cfe7f041b5d2ed1e39fb22b042a  skills/seo-flow/references/prompts/optimize/step-1-the-chatgpt-discovery-prompt.md
+7347ff48c58b562da9106a24896c26bb8b01ff16a60302881f944be0c420cedc  skills/seo-flow/references/prompts/optimize/step-2-the-follow-up-qualifying-prompt.md
+68eaec2bba3874572d4c0035915753900ea38f8665028a94a5afb4b27b4deeeb  skills/seo-flow/references/prompts/optimize/technical-audit-prompt.md
+1396332705e00d1a8d4bd79954e3b37ea89beb5e9c17e2a50da328fae4d703d9  skills/seo-flow/references/prompts/optimize/visibility-follow-up-prompt.md
+1338237452b52d39f5ffbd56fa9fe4b3cbfc710e6caf2ad4b47655d6be249ff1  skills/seo-flow/references/prompts/optimize/visiblity-prompt.md
+357b3cb6b08a9c19d514844ad211bb8b7e1e55b267f1d68c040d86576074b5ea  skills/seo-flow/references/prompts/win/bofu-page-brief-generator.md
+310faa749a27530662703b65e491561acbd01e52d62f0857e3b5a1f895c017d0  skills/seo-flow/references/prompts/win/conversion-audit-prompt.md
+e743e37e28ba73df75d858eb69ffd3e4ba461a27366f15fc108cda6fabe35b32  skills/seo-flow/references/prompts/win/dual-surface-content-scorecard.md

@@ -1,0 +1,33 @@
+# CODEOWNERS for enso-seo
+#
+# Every change to this repository routes review to @enso.
+# Sections below let us call out security-critical paths so a future
+# co-maintainer cannot accidentally land a change without the right
+# eyes on it.
+
+# Default owner — every file unless overridden below.
+*                                   @enso
+
+# Security-critical: SSRF + DNS rebinding + credential handling.
+scripts/url_safety.py               @enso
+scripts/google_auth.py              @enso
+scripts/backlinks_auth.py           @enso
+scripts/render_page.py              @enso
+scripts/fetch_page.py               @enso
+scripts/capture_screenshot.py       @enso
+tests/test_url_safety.py            @enso
+SECURITY.md                         @enso
+
+# Release + distribution: install scripts and version pinning are the
+# supply-chain surface.
+install.sh                          @enso
+install.ps1                         @enso
+.claude-plugin/plugin.json          @enso
+.claude-plugin/marketplace.json     @enso
+requirements.txt                    @enso
+pyproject.toml                      @enso
+CITATION.cff                        @enso
+
+# CI / governance.
+.github/                            @enso
+tests/test_manifest_consistency.py  @enso
