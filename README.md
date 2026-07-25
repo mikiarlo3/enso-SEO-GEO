@@ -1,5 +1,3 @@
-![enso SEO cover: a Claude Code command palette with /seo audit, schema, geo, content, and backlinks commands over a dark CRT panel](assets/cover.svg)
-
 # enso SEO/GEO — the fastest, easiest SEO + GEO audit ever
 
 **enso SEO/GEO is [enso.bot](https://www.enso.bot)'s open-source SEO + GEO audit skill for [Claude Code](https://claude.ai/claude-code) — the most incredible, fastest, easiest way to audit a site for both classic search and AI answer engines.** One command spins up 25 sub-skills and 18 specialist agents in parallel across technical SEO, content quality (E-E-A-T), Schema.org markup, AI search optimization (GEO), local SEO, e-commerce, and international SEO. A full site audit lands in minutes — not the hours a manual review takes — and every run ends with a prioritized action plan of testable recommendations grounded in primary-source guidance from Google.
